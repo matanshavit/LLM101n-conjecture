@@ -1,5 +1,7 @@
 # LLM101n: Let's build a Storyteller (Community Edition)
 
+> Built by [Claude Code](https://claude.ai/claude-code) (Opus 4.6) with human guidance and curation.
+
 Based on Andrej Karpathy's [LLM101n course outline](https://github.com/karpathy/LLM101n), this project is a self-guided version of the course using publicly available materials.
 
 > What I cannot create, I do not understand. -Richard Feynman
@@ -34,3 +36,17 @@ Start with **[CURRICULUM.md](CURRICULUM.md)** — a structured learning path thr
 - Chapter 15 **Finetuning II: RL** (reinforcement learning, RLHF, PPO, DPO)
 - Chapter 16 **Deployment** (API, web app)
 - Chapter 17 **Multimodal** (VQVAE, diffusion transformer)
+
+## How This Was Made
+
+This project was created using [Claude Code](https://claude.ai/claude-code) running Anthropic's Opus 4.6 model, with human direction and review.
+
+**The process:**
+1. **Research phase** — Claude Code systematically researched each of the 17 chapters, gathering publicly available resources (Karpathy's videos, lectures, blog posts, papers, and open-source code). This produced 12 research documents covering all topics.
+2. **Curriculum synthesis** — The research was distilled into a single structured curriculum (`CURRICULUM.md`) with learning objectives, hands-on tasks, verification checkpoints, and supplementary resources for each chapter.
+
+All content was reviewed and curated by a human collaborator.
+
+## License
+
+This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
